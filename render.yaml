@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: educhain-registry
+    env: node
+    plan: free
+    buildCommand: ""
+    startCommand: node server.js
